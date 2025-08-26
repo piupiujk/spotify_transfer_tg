@@ -19,8 +19,7 @@ logging.basicConfig(level=logging.INFO)
 async def main():
     dp.include_router(router)
     await bot.set_my_commands(
-        [BotCommand(command='start', description='Приветствие'),
-         BotCommand(command='menu', description='Главное меню')])
+        [BotCommand(command='start', description='Приветствие')])
     await dp.start_polling(bot)
 
 
